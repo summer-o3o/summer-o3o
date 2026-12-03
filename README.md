@@ -22,9 +22,9 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
 
 <table>
   <tr>
-    <td align="center" valign="middle" width="33%"><h3>⚡&nbsp;+40%</h3>Lighthouse&nbsp;Performance<br/><sub>ERB&nbsp;→&nbsp;Next.js&nbsp;마이그레이션</sub></td>
-    <td align="center" valign="middle" width="33%"><h3>🚀&nbsp;-30%</h3>빌드&nbsp;시간<br/><sub>안&nbsp;쓰는&nbsp;SCSS&nbsp;정리</sub></td>
-    <td align="center" valign="middle" width="33%"><h3>🧹&nbsp;29,911&nbsp;줄</h3>레거시&nbsp;코드&nbsp;제거<br/><sub>번들&nbsp;용량&nbsp;-18%</sub></td>
+    <td align="center" valign="middle"><h3>⚡&nbsp;+40%</h3>Lighthouse&nbsp;Performance<br/><sub>ERB&nbsp;→&nbsp;Next.js&nbsp;마이그레이션</sub></td>
+    <td align="center" valign="middle"><h3>🚀&nbsp;-30%</h3>빌드&nbsp;시간<br/><sub>안&nbsp;쓰는&nbsp;SCSS&nbsp;정리</sub></td>
+    <td align="center" valign="middle"><h3>🧹&nbsp;29,911&nbsp;줄</h3>레거시&nbsp;코드&nbsp;제거<br/><sub>번들&nbsp;용량&nbsp;-18%</sub></td>
   </tr>
 </table>
 
