@@ -18,13 +18,17 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
 
 ## ✨ What I do
 
+<div align="center">
+
 <table>
   <tr>
-    <td align="center" valign="middle" width="33%"><h3>⚡ +40%</h3>Lighthouse 성능<br/><sub>Next.js 마이그레이션</sub></td>
-    <td align="center" valign="middle" width="33%"><h3>🚀 -30%</h3>빌드 시간<br/><sub>안 쓰는 SCSS 정리</sub></td>
-    <td align="center" valign="middle" width="33%"><h3>🧹 29,911줄</h3>레거시 코드 제거<br/><sub>번들 용량 -18%</sub></td>
+    <td align="center" valign="middle" width="33%"><h3>⚡&nbsp;+40%</h3>Lighthouse&nbsp;Performance<br/><sub>ERB&nbsp;→&nbsp;Next.js&nbsp;마이그레이션</sub></td>
+    <td align="center" valign="middle" width="33%"><h3>🚀&nbsp;-30%</h3>빌드&nbsp;시간<br/><sub>안&nbsp;쓰는&nbsp;SCSS&nbsp;정리</sub></td>
+    <td align="center" valign="middle" width="33%"><h3>🧹&nbsp;29,911&nbsp;줄</h3>레거시&nbsp;코드&nbsp;제거<br/><sub>번들&nbsp;용량&nbsp;-18%</sub></td>
   </tr>
 </table>
+
+</div>
 
 - 🏗️ **레거시를 안전하게 옮겨요** — Ruby on Rails·ERB 화면을 Next.js로 단계적 마이그레이션 (SSR·Hydration)
 - 🎨 **디자인 시스템을 만들어요** — 공통 UI 모듈화, Storybook으로 컴포넌트 검토 환경 구축
