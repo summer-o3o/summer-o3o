@@ -10,7 +10,7 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
 사용자 데이터를 보고 더 쓰기 편한 화면을 고민하는 걸 좋아해요.
 
 <a href="mailto:ho_ho95@naver.com"><img src="https://img.shields.io/badge/Email-ho__ho95@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Email" /></a>
-<a href="https://summer-o3o.github.io/SAA/"><img src="https://img.shields.io/badge/Live_Project-SAA_기출_연습-5b4cf0?style=for-the-badge&logo=githubpages&logoColor=white" alt="SAA 기출 연습" /></a>
+<a href="https://summer-o3o.github.io/saa-quiz/"><img src="https://img.shields.io/badge/Live_Project-SAA_기출_연습-5b4cf0?style=for-the-badge&logo=githubpages&logoColor=white" alt="SAA 기출 연습" /></a>
 
 </div>
 
@@ -44,7 +44,7 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📝 <a href="https://github.com/summer-o3o/SAA">SAA 기출 연습</a></h4>
+      <h4>📝 <a href="https://github.com/summer-o3o/saa-quiz">SAA 기출 연습</a></h4>
       AWS SAA-C03 기출 715문제를 폰에서 푸는 PWA.<br/>
       실전 모드·오답노트·오프라인 지원, 문제마다 쓴 한국어 해설과 데이터 자동 검사.<br/><br/>
       <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -52,9 +52,9 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
       <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" /><br/>
-      <a href="https://summer-o3o.github.io/SAA/">▶ 바로 풀어 보기</a>
+      <a href="https://summer-o3o.github.io/saa-quiz/">▶ 바로 풀어 보기</a>
       <br/><br/>
-      <img src="https://raw.githubusercontent.com/summer-o3o/SAA/main/docs/screenshots/01-home-phone.png" width="31%" alt="홈" /> <img src="https://raw.githubusercontent.com/summer-o3o/SAA/main/docs/screenshots/02-correct-phone.png" width="31%" alt="정답 해설" /> <img src="https://raw.githubusercontent.com/summer-o3o/SAA/main/docs/screenshots/06-exam-phone.png" width="31%" alt="실전 모드" />
+      <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/01-home-phone.png" width="31%" alt="홈" /> <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/02-correct-phone.png" width="31%" alt="정답 해설" /> <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/06-exam-phone.png" width="31%" alt="실전 모드" />
     </td>
     <td width="50%" valign="top">
       <h4>🎮 닌텐도 알림 봇들</h4>
