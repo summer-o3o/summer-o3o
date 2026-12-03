@@ -28,12 +28,14 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
   </tr>
 </table>
 
-</div>
+<br/>
 
-- 🏗️ **레거시를 안전하게 옮겨요** — Ruby on Rails·ERB 화면을 Next.js로 단계적 마이그레이션 (SSR·Hydration)
-- 🎨 **디자인 시스템을 만들어요** — 공통 UI 모듈화, Storybook으로 컴포넌트 검토 환경 구축
-- 🧹 **코드 품질을 표준화해요** — ESLint·Prettier 점진 도입, Feature 기반 구조와 팀 컨벤션 문서화
-- ♿ **꼼꼼한 마크업** — 웹 접근성, Pixel Perfect, 다양한 기기 대응
+🏗️ **레거시를 안전하게 옮겨요** — Ruby on Rails·ERB 화면을 Next.js로 단계적 마이그레이션 (SSR·Hydration)<br/>
+🎨 **디자인 시스템을 만들어요** — 공통 UI 모듈화, Storybook으로 컴포넌트 검토 환경 구축<br/>
+🧹 **코드 품질을 표준화해요** — ESLint·Prettier 점진 도입, Feature 기반 구조와 팀 컨벤션 문서화<br/>
+♿ **꼼꼼한 마크업** — 웹 접근성, Pixel Perfect, 다양한 기기 대응
+
+</div>
 
 <br/>
 
