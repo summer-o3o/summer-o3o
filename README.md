@@ -45,8 +45,9 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
   <tr>
     <td width="50%" valign="top">
       <h4>📝 <a href="https://github.com/summer-o3o/saa-quiz">SAA 기출 연습</a></h4>
-      AWS SAA-C03 기출 715문제를 폰에서 푸는 PWA.<br/>
-      실전 모드·오답노트·오프라인 지원, 문제마다 쓴 한국어 해설과 데이터 자동 검사.<br/><br/>
+      AWS SAA-C03 기출 915문제(새 기출 200 포함)를 폰에서 푸는 PWA.<br/>
+      실전 모드·유형별 풀기·오답노트·오프라인 지원.<br/>
+      문제마다 쓴 한국어 해설에 형광펜·키워드 칩으로 "조건 → 답"을 보여 주고, 데이터 검사와 화면 테스트로 해설 품질을 지켜요.<br/><br/>
       <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
@@ -54,7 +55,7 @@ Next.js·React 기반 **레거시 마이그레이션**, **성능 최적화**, **
       <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" /><br/>
       <a href="https://summer-o3o.github.io/saa-quiz/">▶ 바로 풀어 보기</a>
       <br/><br/>
-      <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/01-home-phone.png" width="31%" alt="홈" /> <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/02-correct-phone.png" width="31%" alt="정답 해설" /> <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/06-exam-phone.png" width="31%" alt="실전 모드" />
+      <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/01-home-phone.png" width="31%" alt="홈" /> <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/16-chips-phone.png" width="31%" alt="해설 키워드 칩" /> <img src="https://raw.githubusercontent.com/summer-o3o/saa-quiz/main/docs/screenshots/06-exam-phone.png" width="31%" alt="실전 모드" />
     </td>
     <td width="50%" valign="top">
       <h4>🎮 닌텐도 알림 봇들</h4>
